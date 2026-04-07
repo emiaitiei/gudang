@@ -1,0 +1,23 @@
+:root{
+  --primary-soft: #e8f2ff;
+}
+
+body{
+  background: #f7fbff;
+  color: #0b1f3a;
+}
+
+.app-surface{
+  background: #ffffff;
+  border: 1px solid rgba(13,110,253,.08);
+  border-radius: 14px;
+}
+
+.login-bg{
+  background: radial-gradient(1200px circle at 30% 0%, #e8f2ff 0%, #f7fbff 45%, #ffffff 100%);
+}
+
+.login-card{
+  background: #ffffff;
+}
+
